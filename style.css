@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Card */
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Search Section */
+.search-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.city-input {
+    flex: 1;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+
+.city-input:focus {
+    border-color: #6c63ff;
+}
+
+/* Button */
+.search-button {
+    padding: 12px 18px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #6c63ff;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.search-button:hover {
+    background-color: #554ee2;
+}
+
+/* Loading */
+.loading {
+    text-align: center;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* Error */
+.error {
+    background-color: #ffdddd;
+    color: #b00020;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Weather Details */
+.weather-details {
+    background: #f7f7ff;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.weather-details h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.weather-details p {
+    margin: 6px 0;
+    color: #444;
+    font-size: 15px;
+}
+
+/* Utility */
+.hidden {
+    display: none;
+}
